@@ -1,0 +1,5 @@
+/japp
+/japp.exe
+*.test
+*.out
+.DS_Store

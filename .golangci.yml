@@ -1,0 +1,11 @@
+version: "2"
+
+linters:
+  settings:
+    errcheck:
+      # japp writes user-facing text to stdout/stderr; a failed terminal write
+      # is not actionable and must not turn a successful command into an error.
+      exclude-functions:
+        - fmt.Fprint
+        - fmt.Fprintf
+        - fmt.Fprintln
